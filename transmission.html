@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CYBER//BRUTAL — Transmission</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600;700&family=Syne:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">CB</span>
+        <span class="logo-text">Cyber Brutalism v2.0</span>
+      </a>
+      <nav class="site-nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="vault.html" class="nav-link">Vault</a>
+        <a href="transmission.html" class="nav-link">Transmission</a>
+      </nav>
+    </header>
+
+    <div class="status-bar">
+      <span><span class="status-dot"></span>Channel: Open</span>
+      <span>Encryption: None</span>
+      <span>Awaiting Input</span>
+    </div>
+
+    <main class="site-main">
+      <div class="transmission-layout">
+        <section class="transmission-info">
+          <div>
+            <p class="mono" style="color: var(--neon); margin-bottom: 1rem">// Contact Protocol</p>
+            <h1>Send<br />Transmission</h1>
+            <p style="margin-top: 1.5rem; max-width: 32ch; font-size: 0.85rem">
+              Loud, block-based contact form. Fields styled as retro terminal inputs.
+              No rounded corners. No blur. Just signal.
+            </p>
+          </div>
+
+          <div>
+            <div class="info-block">
+              <div class="label">Frequency</div>
+              <div class="value">contact@cyberbrutal.io</div>
+            </div>
+            <div class="info-block">
+              <div class="label">Coordinates</div>
+              <div class="value">40.7128° N, 74.0060° W</div>
+            </div>
+            <div class="info-block" style="background: var(--neon-alt)">
+              <div class="label">Response Time</div>
+              <div class="value">&lt; 24 Hours</div>
+            </div>
+          </div>
+        </section>
+
+        <section class="transmission-form-wrap">
+          <form id="transmission-form" class="form-terminal">
+            <div class="form-terminal-header">
+              <span>root@cyberbrutal:~$</span>
+              <span>READY<span class="blink-cursor">_</span></span>
+            </div>
+            <div class="form-terminal-body">
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="callsign">Callsign</label>
+                  <input
+                    type="text"
+                    id="callsign"
+                    name="callsign"
+                    class="form-input"
+                    placeholder="enter_identifier..."
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="frequency">Return Frequency</label>
+                  <input
+                    type="email"
+                    id="frequency"
+                    name="frequency"
+                    class="form-input"
+                    placeholder="user@domain.net"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="subject">Transmission Subject</label>
+                <select id="subject" name="subject" class="form-select">
+                  <option value="collab">COLLABORATION REQUEST</option>
+                  <option value="project">NEW PROJECT INQUIRY</option>
+                  <option value="hire">HIRING SIGNAL</option>
+                  <option value="other">UNCLASSIFIED</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="message">Message Payload</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  class="form-textarea"
+                  placeholder="type_your_transmission_here..."
+                  required
+                ></textarea>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn-brutal">Transmit Signal</button>
+                <button type="reset" class="btn-brutal neon-alt">Clear Buffer</button>
+              </div>
+            </div>
+          </form>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-block">© 2026 Cyber Brutalism</div>
+      <div class="footer-block">Open Channel 24/7</div>
+      <div class="footer-block">End of Line</div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
